@@ -29,7 +29,7 @@ $\text{\color{#DCDBF9}૮꒰ \color{#A7CCE9}•̯́ \color{#96A6DF}༝ •̯̀\c
 
 
 <div align="center">
-  <a href="https://timejumpduo.straw.page">straw</a> +
+  <a href="https://rentry.co/fidgito">rentry WIPPP</a> +
   <a href="https://tealiexd.atabook.org/?page=1">ata</a>
 </div>
 
