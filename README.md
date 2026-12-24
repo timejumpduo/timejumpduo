@@ -1,11 +1,7 @@
-<p align="center">
-<img width="350" alt="image" src="https://github.com/user-attachments/assets/05ff54b8-88f5-483a-8379-231b8a425ad1" />
+‌<p align="center">
+thank u guys for all the tree messages I LOVE YOUGUYSSM HAVE A MERRY CHRISTMAS !!!!!!!!!!!!!!!!
+
 <p>
-
-
-<div align="center">
-<a href="https://colormytree.me/2026/01JEFA7X3CRD8SQ8150BR23YTH">color my tree!</a>
-</div>
 
 
 
