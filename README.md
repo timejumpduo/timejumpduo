@@ -1,7 +1,4 @@
-‌<p align="center">
-thank u guys for all the tree messages I LOVE YOUGUYSSM HAVE A MERRY CHRISTMAS !!!!!!!!!!!!!!!!
 
-<p>
 
 
 
